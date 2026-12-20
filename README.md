@@ -29,7 +29,7 @@ O projeto está em desenvolvimento. Entre as funcionalidades planejadas estão:
 ## Como executar localmente
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/Gus-cavalcante/talentflow/tree/main
 cd talentflow
 npm install
 npm run dev
