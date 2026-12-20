@@ -1,32 +1,56 @@
-# React + TypeScript + Vite
+# TalentFlow
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Plataforma de gestão de vagas e recrutamento que busca conectar candidatos, empresas e recrutadores em um único ambiente.
 
-Currently, two official plugins are available:
+## Objetivo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Desenvolver uma aplicação Fullstack para gerenciar oportunidades profissionais, candidaturas e processos seletivos, com foco em organização, segurança e experiência do usuário.
 
-## React Compiler
+## Tecnologias
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- TypeScript
+- Vite
+- Vitest
+- Supabase (integração planejada)
 
-## Expanding the Oxlint configuration
+## Funcionalidades
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+O projeto está em desenvolvimento. Entre as funcionalidades planejadas estão:
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+- Autenticação e gerenciamento de usuários.
+- Cadastro e gerenciamento de candidatos.
+- Cadastro e gerenciamento de empresas.
+- Publicação e gerenciamento de vagas.
+- Inscrição e acompanhamento de candidaturas.
+- Gestão de processos seletivos.
+- Controle de acesso e proteção de dados.
+
+## Como executar localmente
+
+```bash
+git clone URL_DO_REPOSITORIO
+cd talentflow
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Testes
+
+```bash
+npm run test
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+## Status
+
+Em desenvolvimento.
+
+## Autor
+Gus-cavalcante
+Desenvolvido como projeto de portfólio Fullstack.
